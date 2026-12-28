@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07132a">
+<meta name="description" content="TRPGのルール・能力値・悪魔・スキル・アルカナ・アイテムを参照できるオンラインルールブック。">
+<title>女神異聞録TRPG | オンラインルールブック</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へ移動</a>
+<header class="mobile-header">
+  <button type="button" id="menu-toggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="sidebar"><span class="menu-bars"></span></button>
+  <a class="mobile-brand" href="#/home"><span class="brand-mark"></span>女神異聞録TRPG</a>
+  <button type="button" class="icon-button search-trigger" aria-label="全文検索"><span class="search-icon"></span></button>
+</header>
+<div class="shell">
+  <aside class="sidebar" id="sidebar">
+    <a href="#/home" class="brand">
+      <span class="brand-mark" aria-hidden="true"><i></i></span>
+      <span><small>MEGAMI IBUNROKU</small><strong>女神異聞録</strong><em>TRPG RULEBOOK</em></span>
+    </a>
+    <button class="sidebar-search search-trigger" type="button"><span class="search-icon"></span><span>ルールを検索</span><kbd>Ctrl K</kbd></button>
+    <nav id="navigation" aria-label="ルールブック目次"></nav>
+    <div class="sidebar-foot"><span class="status-dot"></span> ONLINE RULEBOOK <span>v0.2</span></div>
+  </aside>
+  <button type="button" id="nav-scrim" class="scrim" aria-label="メニューを閉じる" hidden></button>
+  <main id="main" tabindex="-1">
+    <div id="app"><div class="loading">ルールブックを読み込んでいます…</div></div>
+    <noscript><p>このルールブックの閲覧にはJavaScriptを有効にしてください。</p></noscript>
+  </main>
+</div>
+<dialog id="search-dialog" class="search-dialog" aria-labelledby="search-title">
+  <div class="dialog-header"><h2 id="search-title">全文検索</h2><button type="button" data-close="search-dialog" class="close-button" aria-label="閉じる">×</button></div>
+  <div class="search-field"><span class="search-icon"></span><input id="global-query" type="search" placeholder="ルール、悪魔、スキル、アイテム…" autocomplete="off" aria-label="全文検索キーワード"></div>
+  <div id="search-results" class="search-results" aria-live="polite"></div>
+</dialog>
+<dialog id="entry-dialog" class="entry-dialog" aria-labelledby="entry-title"><div id="entry-content"></div></dialog>
+</body>
+</html>
